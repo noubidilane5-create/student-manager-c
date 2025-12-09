@@ -1,41 +1,43 @@
 # Student Manager in C
 
-Dieses kleine Programm verwaltet eine Liste von Studenten.  
-Man kann Studenten hinzufügen, suchen, löschen und die gesamte Liste ausgeben.  
-Das Projekt dient zum Üben von Strukturen, Arrays und einfachem Input-Handling in C.
+A small console program to manage student records.  
+The application allows you to add students, search for them, delete entries and print all stored records.  
+This project was created to practice working with structs, arrays and basic input handling in C.
 
 ---
 
-## Kompilieren
+## Compile
 
 ```bash
-gcc Studen-manager.c -o student_manager
-Ausführen
+gcc student_manager.c -o student_manager
+Run
 bash
 Code kopieren
 ./student_manager
-Funktionen
-Studenten eingeben
+Features
+Add new students
 
-Studenten suchen
+Search by last name
 
-Studenten löschen
+Delete students
 
-Alle Studenten anzeigen
+Print all records
 
-Liste zurücksetzen
+Reset the list
 
-Verwendete Konzepte
-Strukturen (struct)
+Concepts used
+Structs in C
 
-Arrays von Strukturen
+Arrays of structs
 
-fgets + Entfernen des \n
+Input handling with scanf and fgets
 
-strcmp zum Vergleichen von Strings
+Removing newline characters using strcspn
 
-Eingabepuffer löschen
+String comparison with strcmp
 
-Menü mit do-while
+Clearing the input buffer
 
-Dieses Projekt ist Teil meiner Übungen zur C-Programmierung.
+Menu with do-while loop
+
+This project is part of my C programming practice.
