@@ -236,4 +236,5 @@ int main()
     } while (auswahl != 6);
 
     return 0;
+
 }
