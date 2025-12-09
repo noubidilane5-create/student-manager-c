@@ -4,11 +4,11 @@ A small console program to manage student records.
 The application allows you to add students, search for them, delete entries and print all stored records.  
 This project was created to practice working with structs, arrays and basic input handling in C.
 
----
 
-## Compile
 
-```bash
+ Compile
+
+bash
 gcc student_manager.c -o student_manager
 Run
 bash
@@ -41,4 +41,4 @@ Clearing the input buffer
 Menu with do-while loop
 
 This project is part of my C programming practice.
-#
+
